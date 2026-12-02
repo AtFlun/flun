@@ -67,7 +67,7 @@ Flun 生态包索引:列出全部官方包、查看用途与安装命令、一�
 ```sh
 npm i -D @flun/flun # 项目内安装(作为开发工具)
 
-npm i -g @flun/flun # 全局安装(建议);之后使用 `flun` 查看用法
+npm i -g @flun/flun # 全局安装(建议);之后使用 `flun help` 查看用法
 
 ```
 
@@ -128,5 +128,5 @@ ISC
 
 - 主页:[npm 包页面](https://www.npmjs.com/package/@flun/flun#readme)
 - 源码:[GitHub](https://github.com/AtFlun/flun)
-- 中国:[gitee](https://gitee.com/AtFlun/flun.git)
+- 中国镜像:[gitee](https://gitee.com/AtFlun/flun.git)
 - 问题反馈:[Issues](https://github.com/AtFlun/flun/issues)
